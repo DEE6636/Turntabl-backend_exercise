@@ -1,0 +1,58 @@
+Practical Question:
+
+You are designing a simple banking system in Java. Create a set of classes to model different types of bank accounts.
+
+Requirements:
+
+1. Create an abstract class BankAccount with:
+
+a. Fields: accountNumber, accountHolderName, and balance.
+
+b. An abstract method calculateInterest().
+
+c. A final method displayAccountDetails() that prints account information.
+
+2. Create two concrete subclasses:
+
+a. SavingsAccount
+
+b. CurrentAccount Each must:
+
+c. Implement calculateInterest() differently.
+
+d. Override the toString() method.
+
+3. Constructor Overloading:
+
+a. Create multiple constructors in both SavingsAccount and CurrentAccount to initialize with or without initial balance.
+
+4. Method Overriding:
+
+a. Override the toString() method to display customized account information.
+
+5. Interface:
+
+a. Create an interface LoanAccount with a method applyForLoan().
+
+b. Let SavingsAccount implement LoanAccount and its methods.
+
+6. Use of final keyword:
+
+a. Make some variables/methods final where appropriate.
+
+7. Abstraction:
+
+a. Show how abstraction helps to hide the implementation of calculateInterest() and only expose the method signature to the outside.
+
+
+Example Deliverables:
+
+· Java classes: BankAccount, SavingsAccount, CurrentAccount, LoanAccount.
+
+· Demonstrate constructor overloading.
+
+· Demonstrate method overriding.
+
+· Demonstrate implementation of abstraction via an abstract class and interface.
+
+· Use of the final keyword properly in variables/methods.
